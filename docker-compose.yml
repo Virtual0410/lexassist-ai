@@ -1,0 +1,55 @@
+version: "3.9"
+
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      API_KEY: ${API_KEY:-dev-local-api-key}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:?Set ANTHROPIC_API_KEY in .env}
+      LLM_MODEL: ${LLM_MODEL:-claude-sonnet-4-6}
+      DATABASE_URL: postgresql://lexassist:lexassist@postgres:5432/lexassist
+      REDIS_URL: redis://redis:6379/0
+      CHROMA_PERSIST_DIR: /app/data/chroma_db
+    volumes:
+      # Persist the vector store outside the container so re-running
+      # `docker compose up` doesn't force you to re-ingest every time
+      - chroma_data:/app/data/chroma_db
+      - ./data/sample_docs:/app/data/sample_docs:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: lexassist
+      POSTGRES_PASSWORD: lexassist
+      POSTGRES_DB: lexassist
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U lexassist"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  pgdata:
+  redisdata:
+  chroma_data:

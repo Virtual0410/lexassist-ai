@@ -1,0 +1,42 @@
+[
+  {
+    "query": "How can either party terminate this agreement?",
+    "relevant_doc_ids": ["nda_sample", "service_agreement_sample"]
+  },
+  {
+    "query": "What happens to shared property if we divorce?",
+    "relevant_doc_ids": ["prenup_sample"]
+  },
+  {
+    "query": "How long does the confidentiality obligation last after the relationship ends?",
+    "relevant_doc_ids": ["nda_sample"]
+  },
+  {
+    "query": "What is considered separate property versus marital property?",
+    "relevant_doc_ids": ["prenup_sample"]
+  },
+  {
+    "query": "Is there a non-compete clause and how long does it last?",
+    "relevant_doc_ids": ["employment_agreement_sample"]
+  },
+  {
+    "query": "What governing law and jurisdiction applies to disputes?",
+    "relevant_doc_ids": ["nda_sample", "service_agreement_sample", "employment_agreement_sample"]
+  },
+  {
+    "query": "Can this agreement be assigned to a third party?",
+    "relevant_doc_ids": ["service_agreement_sample"]
+  },
+  {
+    "query": "What are the payment terms and late fee penalties?",
+    "relevant_doc_ids": ["service_agreement_sample"]
+  },
+  {
+    "query": "What counts as a breach of confidentiality under this NDA?",
+    "relevant_doc_ids": ["nda_sample"]
+  },
+  {
+    "query": "How is spousal support or alimony handled in this agreement?",
+    "relevant_doc_ids": ["prenup_sample"]
+  }
+]

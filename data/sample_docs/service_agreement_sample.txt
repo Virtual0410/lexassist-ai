@@ -1,0 +1,33 @@
+CONSULTING SERVICES AGREEMENT
+
+This Consulting Services Agreement ("Agreement") is entered into between
+Contoso Client Corp ("Client") and Northwind Consulting Group ("Consultant").
+
+1. SERVICES
+Consultant shall provide software architecture consulting services as
+described in Exhibit A, delivered on a monthly retainer basis.
+
+2. PAYMENT TERMS
+Client shall pay Consultant a monthly fee of $12,000, due within thirty
+(30) days of invoice. Late payments shall accrue a penalty of 1.5% per
+month on the outstanding balance.
+
+3. TERM AND TERMINATION
+This Agreement begins on the Effective Date and continues on a
+month-to-month basis. Either party may terminate this Agreement with
+sixty (60) days written notice. Client may terminate immediately for
+Consultant's material breach that remains uncured after fifteen (15) days.
+
+4. ASSIGNMENT
+Neither Party may assign this Agreement without the prior written consent
+of the other Party, except that either Party may assign this Agreement to
+a successor entity in connection with a merger or sale of substantially
+all assets.
+
+5. INTELLECTUAL PROPERTY
+All work product created by Consultant under this Agreement shall be
+considered "work made for hire" and shall belong exclusively to Client
+upon full payment.
+
+6. GOVERNING LAW
+This Agreement is governed by the laws of the State of New York.

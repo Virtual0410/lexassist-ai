@@ -1,0 +1,33 @@
+EMPLOYMENT AGREEMENT
+
+This Employment Agreement is made between Vandelay Industries Inc.
+("Company") and the employee identified in the signature block below
+("Employee").
+
+1. POSITION AND DUTIES
+Employee shall serve as Senior Software Engineer, reporting to the VP of
+Engineering, and shall perform duties consistent with that role.
+
+2. COMPENSATION
+Employee shall receive an annual base salary of $145,000, paid on a
+bi-weekly basis, subject to standard payroll withholdings.
+
+3. NON-COMPETE
+During employment and for a period of twelve (12) months following
+termination, Employee shall not, within the United States, work for or
+provide services to any business that directly competes with Company's
+core products.
+
+4. CONFIDENTIALITY
+Employee agrees not to disclose Company trade secrets or confidential
+business information, both during and after employment, indefinitely.
+
+5. TERMINATION
+Employment is at-will. Either party may terminate the employment
+relationship at any time, with or without cause, subject to applicable
+law.
+
+6. GOVERNING LAW AND DISPUTES
+This Agreement shall be governed by the laws of the State of Texas. Any
+disputes arising under this Agreement shall be resolved through binding
+arbitration in Austin, Texas.

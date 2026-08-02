@@ -1,0 +1,39 @@
+MUTUAL NON-DISCLOSURE AGREEMENT
+
+This Mutual Non-Disclosure Agreement ("Agreement") is entered into between
+Acme Consulting LLC and Beta Innovations Inc. (each a "Party" and together
+the "Parties").
+
+1. CONFIDENTIAL INFORMATION
+Each Party may disclose to the other certain confidential technical,
+business, and financial information. Confidential Information includes but
+is not limited to product designs, source code, customer lists, and pricing
+strategies.
+
+2. TERM
+This Agreement shall remain in effect for two (2) years following the
+Effective Date. The confidentiality obligations set forth in Section 3
+shall survive termination for a period of three (3) years.
+
+3. OBLIGATIONS
+Each Party agrees not to disclose the other Party's Confidential Information
+to any third party without prior written consent, and to use such
+information solely for the purpose of evaluating a potential business
+relationship. A breach of confidentiality includes disclosure to any
+unauthorized third party, use of Confidential Information for competitive
+purposes, or failure to return or destroy materials upon request.
+
+4. TERMINATION
+Either Party may terminate this Agreement upon thirty (30) days written
+notice to the other Party. Termination shall not relieve either Party of
+obligations under Section 3.
+
+5. GOVERNING LAW
+This Agreement shall be governed by and construed in accordance with the
+laws of the State of Delaware, without regard to its conflict of laws
+principles. Any disputes shall be resolved in the state or federal courts
+located in Delaware.
+
+6. CONTACT
+For questions regarding this Agreement, contact legal@acmeconsulting.example
+or call 555-201-4488.
