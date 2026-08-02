@@ -15,13 +15,6 @@ venv/
 # Vector store (generated, don't commit embeddings)
 data/chroma_db/
 
-# Sample docs: the 4 synthetic demo files shipped with this repo are tracked
-# (fake companies/names, safe to commit). If you swap in REAL contracts/NDAs
-# for your own testing, git-ignore them individually or they'll get committed.
-# Safer default for a real deployment: flip this to block everything, like:
-#   data/sample_docs/*
-#   !data/sample_docs/.gitkeep
-
 # Postgres / Redis local volumes
 pgdata/
 redisdata/
